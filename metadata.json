@@ -1,0 +1,6 @@
+{
+  "name": "IRRIFER – Sistemas de Irrigação",
+  "description": "Soluções em irrigação agrícola em Rio Verde e todo o Brasil: projetos, sistemas de irrigação, peças e manutenção especializada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
